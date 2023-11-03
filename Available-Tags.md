@@ -7,8 +7,6 @@ List of tags provided by ScoreHud.
 |`{scorehud.online}`|The number of players online on the server|
 |`{scorehud.max_online}`|Maximum number of players that the server supports|
 |`{scorehud.item_name}`|The name of the item in players hand|
-|`{scorehud.item_id}`|The id of the item in players hand|
-|`{scorehud.item_meta}`|The meta of the item in players hand|
 |`{scorehud.item_count}`|The count of the item in players hand|
 |`{scorehud.x}`|Player's `x` coordinate|
 |`{scorehud.y}`|Player's `y` coordinate|
